@@ -24,13 +24,13 @@ See [`routing.md`](./routing.md) for the routing table.
 
 ## 🚀 Installation
 
-The canon plugs into a [winter](https://github.com/paul-gross/winter) workspace as a standalone extension. Add to the
+The canon plugs into a [winter](https://github.com/c5xlabs/winter) workspace as a standalone extension. Add to the
 workspace's `.winter/config.toml`:
 
 ```toml
 [[standalone_repository]]
 name = "winter-canon"
-url  = "git@github.com:paul-gross/winter-canon.git"
+url  = "git@github.com:c5xlabs/winter-canon.git"
 path = ".winter/ext/canon"
 ```
 
