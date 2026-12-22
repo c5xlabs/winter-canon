@@ -1,31 +1,24 @@
 # ❄️ winter-canon
 
-The **Canon**: the universal, enforceable substrate true of *every* agentic harness — independent of language, project,
-or workflow.
+The **Canon**: universal conventions for agent-facing context, true of *every* agentic harness whatever its language,
+project, or workflow, for a harness to adopt as its bottom layer and build its own conventions on.
 
-These are the rules and governance for agent-facing context. They hold whether the harness governs a Python service, a
-C# game engine, an Angular frontend, or a docs repo. A harness in any ecosystem can adopt this canon as its bottom layer
-and build its project- and language-specific conventions on top.
+📚 **Documentation:** <https://paul-gross.github.io/winter-docs/conventions/canon/>
 
-## ✨ What's here
+## ✨ Features
 
-- **Authoring & organization law** — how any agent-facing markdown file is written, placed, and split so a cold agent
-  finds the one fact it needs: cross-cutting authoring principles (`principles.md`), the voice of governance context
-  (`voice.md`), progressive disclosure (`progressive-disclosure.md`), and placement/admission rules (`organization.md`).
-  The slot skeleton and stable-id scheme the canon's own rules are written in (`rule-shape.md`) bind only this repo.
-- **Harness-design law** — what makes a harness extensible by agents and how its parts divide: the standard domains a
-  harness organizes into and when each is read (`harness-structure.md`), the facts-vs-methodology seam
-  (`facts-vs-methodology.md`), the four levers of agent productivity (`four-levers.md`), the required verifiability
-  matrix (`verifiability-matrix.md`) and architecture guidance (`architecture-guidance.md`), the cold-spawn behavioral
-  eval for harness changes (`evaluating-harness-changes.md`), the channels a standard binds through
-  (`enforcement-channels.md`), and the standing-tending registry (`gardening-axes.md`).
+- **Authoring and organization rules**: how any agent-facing markdown file is written, placed, and split, so a cold
+  agent finds the one fact it needs
+- **Harness-design rules**: what makes a harness extensible by agents, which parts it has, and when each is read
+- **Verification and enforcement**: the verifiability matrix every harness declares, a behavioral evaluation for harness
+  changes, and the channels a standard binds through
+- **Citable ids**: every rule has a stable `canon:<slug>` id for a review or another rule to cite
 
-See [`routing.md`](./routing.md) for the routing table.
+[routing.md](./routing.md) lists every rule and when to read it.
 
 ## 🚀 Installation
 
-The canon plugs into a [winter](https://github.com/c5xlabs/winter) workspace as a standalone extension. Add to the
-workspace's `.winter/config.toml`:
+Add to the workspace's `.winter/config.toml`:
 
 ```toml
 [[standalone_repository]]
@@ -34,18 +27,21 @@ url  = "git@github.com:c5xlabs/winter-canon.git"
 path = ".winter/ext/canon"
 ```
 
-Then run `winter ws init`. Its conventions are addressed via the `winter-canon:` path notation (e.g.
-`winter-canon:/principles.md`).
+Then run `winter workspace setup`.
 
-A non-winter consumer can vendor or submodule the repo just as well — the canon depends on nothing and knows nothing
-about winter.
+Outside a Winter workspace, vendor the repository or add it as a submodule; the canon depends on nothing.
 
 ## 🎯 Scope
 
 The canon owns only what is true of *every* harness. Language-specific code standards, project-specific architecture,
 and one team's workflow methodology are **not** canon — they live in the consuming harness and build on this substrate.
 
+## Contributing
+
+winter-canon is built by its maintainers and the agents they run. Ideas and suggestions are very welcome.
+[CONTRIBUTING.md](./CONTRIBUTING.md) says how a change lands here.
+
 ## License
 
-Source-available under the Functional Source License 1.1 (FSL-1.1-ALv2). Each release converts to Apache License 2.0 two
-years after it ships. See LICENSE.
+Source-available under the Functional Source License 1.1 (FSL-1.1-ALv2). Each version converts to Apache License 2.0 two
+years after it is made available. See [LICENSE](./LICENSE).
