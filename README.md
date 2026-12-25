@@ -3,7 +3,7 @@
 The **Canon**: universal conventions for agent-facing context, true of *every* agentic harness whatever its language,
 project, or workflow, for a harness to adopt as its bottom layer and build its own conventions on.
 
-📚 **Documentation:** <https://paul-gross.github.io/winter-docs/conventions/canon/>
+📚 **Documentation:** <https://winter.c5xlabs.com/docs/conventions/canon/>
 
 ## ✨ Features
 
